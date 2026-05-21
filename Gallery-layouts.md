@@ -43,4 +43,4 @@ The aspect ratio of each thumbnail container in the grid. Accepts any valid CSS 
 
 When `true`, captions are shown overlaid on thumbnails on hover, in addition to appearing in the lightbox. When `false`, captions only appear in the lightbox.
 
-Note: if the visitor has JavaScript disabled, captions are always shown below each thumbnail regardless of this setting.
+Note: if the visitor has JavaScript disabled, captions are always shown over each thumbnail regardless of this setting.
