@@ -46,7 +46,7 @@ If deploying to a root domain, omit the trailing path:
 
 **Type:** `boolean`
 
-Enables a hamburger-style mobile navigation menu on small screens. Recommended if you have many [[Custom-pages|custom pages]].
+Enables a hamburger-style mobile navigation menu on small screens. Recommended if you have many [custom pages](Custom-pages).
 
 When disabled, the site's navigation links are displayed inline in the header on all viewports. When enabled, the links are hidden behind a hamburger menu button on small viewports.
 
