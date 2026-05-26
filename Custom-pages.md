@@ -41,14 +41,12 @@ The `src/pages/_data.yml` file defines directory-wide front matter defaults that
 
 ```yaml
 menu: true
-layout: layouts/base.vto
 templateEngine:
   - vto
   - md
 ```
 
 * **`menu: true`**: Automatically add the page to the navigation menu in the header.
-* **`layout: layouts/base.vto`**: Sets the default layout template for rendering custom pages.
 * **`templateEngine`**: Configures which templating enginge is used to process the page files. The default `[vto, md]` allows the use of Vento variables or includes inside Markdown files.
 
 Most users will not need to modify these settings.

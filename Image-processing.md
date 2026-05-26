@@ -77,7 +77,7 @@ Suggested starting points:
 | `webp` | 75–85 | 80–88 |
 | `png` | 100 (lossless) | 100 |
 
-AVIF achieves roughly equivalent quality to JPEG at significantly lower quality numbers — a AVIF at 70 often looks similar to a JPEG at 85.
+AVIF achieves roughly equivalent quality to JPEG at significantly lower quality numbers – a AVIF at 70 often looks similar to a JPEG at 85.
 
 #### `chromaSubsampling`
 

@@ -13,17 +13,19 @@ Site metadata, gallery layout, and image processing settings. Edit it using Lume
 - [Site metadata](Site-metadata): Website name, favicon, base url, social media handles, and other metadata.
 - [Gallery layouts](Gallery-layouts): Layout and display options for the gallery.
 - [Image processing](Image-processing): Thumbnail and lightbox image processing settings.
+
 ### `src/_data/images.ods`
 
 The spreadsheet that controls the gallery images and metadata.
 
 - [Spreadsheet reference](Spreadsheet-reference): Reserved columns, custom metadata columns, multi-value syntax, date formats
 
-### `src/pages/`
+### Custom pages
 
-Extra pages beyond the gallery page, such as an "About" or "Contact" page.
+Extra pages beyond the index page, such as an "About" or "Contact" page.
 
-- [Custom pages](Custom-pages): How to create and manage custom pages.
+- [Custom pages](Custom-pages): How to create and manage custom non-gallery pages.
+- [Multiple galleries](Multiple-galleries): How to create and manage multiple galleries using the `query` parameter.
 
 ### SCSS variables
 
