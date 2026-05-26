@@ -10,6 +10,7 @@
 
 - [[Spreadsheet reference]]
 - [[Custom pages]]
+- [[Multiple galleries]]
 
 ### Styling
 
