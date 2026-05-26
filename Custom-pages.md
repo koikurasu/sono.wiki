@@ -50,3 +50,32 @@ templateEngine:
 * **`templateEngine`**: Configures which templating enginge is used to process the page files. The default `[vto, md]` allows the use of Vento variables or includes inside Markdown files.
 
 Most users will not need to modify these settings.
+
+## Adding a Form
+
+Soño styles standard HTML form elements, so forms can be added to a custom contact page without needing any CSS classes. For example, here is a standard form you can add to a page (e.g. `src/contact.vto`):
+
+```html
+<form action="YOUR_BACKEND_ENDPOINT" method="post">
+  <fieldset>
+    <div>
+      <label for="contact-name">Full Name</label>
+      <input type="text" id="contact-name" name="name" required />
+    </div>
+
+    <div>
+      <label for="contact-email">Email Address</label>
+      <input type="email" id="contact-email" name="email" required />
+    </div>
+
+    <div>
+      <label for="contact-message">Message</label>
+      <textarea id="contact-message" name="message" rows="6" required></textarea>
+    </div>
+
+    <button type="submit">Send Message</button>
+  </fieldset>
+</form>
+```
+
+Remember to update the `action` attribute to point to your backend endpoint (provided by a third party or your hosting provider, e.g. Netlify Forms, Formspree, etc.).
