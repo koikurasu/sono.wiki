@@ -4,7 +4,7 @@ Soño supports creating and managing custom content pages, such as an "About" or
 
 ## Directory structure
 
-All custom pages are stored as Markdown files inside the `src/pages/` directory:
+Custom pages that are configured for editing through LumeCMS are stored as Markdown files inside the `src/pages/` directory:
 
 ```text
 src/
@@ -15,9 +15,9 @@ src/
 
 ## Adding new pages
 
-Create a new file in the `src/pages/` directory. By default this page will be accessible through the header's navigation menu.
+To create a new page editable through LumeCMS, create a new Markdown file in the `src/pages/` directory. By default this page will be accessible through the header's navigation menu.
 
-Pages can use any templating engine supported by Lume. By default [src/pages/_data.yml](#folder-configuration-_datayml) is configured to use Markdown and Vento.
+Custom pages can also be created in the `src/` folder. Pages can use any templating engine supported by Lume. By default [src/pages/_data.yml](#folder-configuration-_datayml) is configured to use Markdown and Vento.
 
 ### Front matter attributes
 
@@ -53,28 +53,37 @@ Most users will not need to modify these settings.
 
 ## Adding a Form
 
-Soño styles standard HTML form elements, so forms can be added to a custom contact page without needing any CSS classes. For example, here is a standard form you can add to a page (e.g. `src/contact.vto`):
+Soño styles standard HTML form elements, so forms can be added without needing any CSS classes. The following is an example contact form you can add to a custom page:
 
 ```html
 <form action="YOUR_BACKEND_ENDPOINT" method="post">
-  <fieldset>
-    <div>
-      <label for="contact-name">Full Name</label>
-      <input type="text" id="contact-name" name="name" required />
-    </div>
+  <div>
+    <label for="contact-name">Name</label>
+    <input type="text" id="contact-name" name="name" placeholder="Jane Doe" required />
+  </div>
 
-    <div>
-      <label for="contact-email">Email Address</label>
-      <input type="email" id="contact-email" name="email" required />
-    </div>
+  <div>
+    <label for="contact-email">Email Address</label>
+    <input type="email" id="contact-email" name="email" placeholder="jane.doe@example.com" required />
+  </div>
 
-    <div>
-      <label for="contact-message">Message</label>
-      <textarea id="contact-message" name="message" rows="6" required></textarea>
-    </div>
+  <div>
+    <label for="contact-subject">Inquiry Type</label>
+    <select id="contact-subject" name="subject" required>
+      <option value="" disabled selected>Select an option...</option>
+      <option value="general">General Question</option>
+      <option value="licensing">Image Licensing</option>
+      <option value="commission">Commission</option>
+      <option value="other">Other Inquiry</option>
+    </select>
+  </div>
 
-    <button type="submit">Send Message</button>
-  </fieldset>
+  <div>
+    <label for="contact-message">Message</label>
+    <textarea id="contact-message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+  </div>
+
+  <button type="submit">Send Message</button>
 </form>
 ```
 
