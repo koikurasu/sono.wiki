@@ -1,4 +1,4 @@
-# Custom Pages
+# Custom pages
 
 Soño supports creating and managing custom content pages, such as an "About" or "Contact" page, alongside your main image gallery. Pages can be added and modified through LumeCMS by running `deno task serve` then visiting [http://localhost:3000/admin/collection/pages](http://localhost:3000/admin/collection/pages) in your browser, or by editing the files in the `src/pages/` directory in a text editor. LumeCMS provides a live preview and a visual Markdown editor.
 
@@ -51,7 +51,7 @@ templateEngine:
 
 Most users will not need to modify these settings.
 
-## Adding a Form
+## Adding a form
 
 Soño styles standard HTML form elements, so forms can be added without needing any CSS classes. The following is an example contact form you can add to a custom page:
 

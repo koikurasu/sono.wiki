@@ -1,8 +1,8 @@
-# Image Processing
+# Image processing
 
 The following fields in `src/_data.json` control image processing and thumbnail generation for your gallery.
 
-## Image Dimensions
+## Image dimensions
 
 ### `thumbnail_dimension`
 
@@ -27,7 +27,7 @@ Sets the maximum dimension used for lightbox images. Images larger than this val
 
 When `true`, the original image files are not copied to `_site/`; only the generated thumbnails and lightbox images are included. Recommended to save disk space. Has no effect if `lightbox_dimension` is `0`, since in that case the originals are the lightbox images.
 
-## Image Formats
+## Image formats
 
 The `thumbnail_formats` and `lightbox_formats` arrays in `_data.json` control what image formats are generated at build time. Each entry in the array produces one output file per source image.
 
@@ -52,7 +52,7 @@ Example correct configuration:
 ]
 ```
 
-### Format Options
+### Format options
 
 These fields are supported in the LumeCMS settings UI.
 

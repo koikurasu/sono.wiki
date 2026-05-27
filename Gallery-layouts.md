@@ -1,4 +1,4 @@
-# Gallery Layouts
+# Gallery layouts
 
 The following fields in `src/_data.json` control how the gallery looks through layout and thumbnail cropping options.
 

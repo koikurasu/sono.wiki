@@ -1,4 +1,4 @@
-# Spreadsheet Reference
+# Spreadsheet reference
 
 The image gallery is built from the spreadsheet `src/_data/images.ods`. Every image should have one row in the spreadsheet. 
 

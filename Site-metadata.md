@@ -1,4 +1,4 @@
-# Site Metadata
+# Site metadata
 
 The following fields in `src/_data.json` control site metadata, such as the site name and url.
 
