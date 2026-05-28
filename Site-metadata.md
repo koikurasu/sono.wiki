@@ -26,22 +26,6 @@ The path to the site's favicon. SVG is recommended since it scales to any size. 
 
 The primary language of the site as a BCP 47 language tag. Used in the `<html lang="">` attribute. Examples: `"en"`, `"fr"`, `"ja"`, `"zh-TW"`.
 
-## `base_url`
-
-**Type:** `string` (absolute URL)
-
-The full URL of your deployed site, including protocol and any subdirectory. Required for correct asset linking when deploying to a subdirectory (e.g. GitHub Pages project sites).
-
-```json
-"base_url": "https://username.github.io/repo-name"
-```
-
-If deploying to a root domain, omit the trailing path:
-
-```json
-"base_url": "https://example.com"
-```
-
 ## `mobile_menu`
 
 **Type:** `boolean`
